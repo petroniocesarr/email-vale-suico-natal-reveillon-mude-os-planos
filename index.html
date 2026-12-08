@@ -18,24 +18,25 @@ body{font-family:RHD,sans-serif;color:var(--carvao)}
 .rule:before,.rule:after{content:"";height:1px;width:56px;background:currentColor;opacity:.45}
 
 /* hero tela cheia */
-.hero{position:relative;width:640px;height:620px;overflow:hidden}
+.hero{position:relative;width:640px;height:1021px;overflow:hidden}
 .hero>img{width:100%;height:100%;object-fit:cover;display:block}
-.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,28,62,.92) 0%,rgba(20,28,62,.7) 20%,rgba(20,28,62,0) 34%,rgba(20,28,62,0) 40%,rgba(20,28,62,.62) 58%,rgba(42,58,118,1) 92%)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,14,40,.78) 0%,rgba(10,14,40,.5) 12%,rgba(10,14,40,0) 21%,rgba(10,14,40,0) 100%)}
 .hero .top{position:absolute;top:0;left:0;right:0;z-index:2;text-align:center;padding:30px 40px 0;color:#fff}
 .hero .top img{width:190px;display:block;margin:0 auto 18px}
-.hero .top .t1{text-shadow:0 1px 8px rgba(10,14,40,.8);font-size:13px;letter-spacing:.3em;font-weight:900}
-.hero .top .t2{text-shadow:0 1px 8px rgba(10,14,40,.9);margin-top:8px;font-size:11px;color:var(--am)}
-.hero .tx{position:absolute;left:0;right:0;bottom:58px;z-index:2;text-align:center;color:#fff;padding:0 50px}
+.hero .top .t1{text-shadow:0 1px 10px rgba(5,8,30,1),0 0 3px rgba(5,8,30,.9);font-size:13px;letter-spacing:.3em;font-weight:900}
+.hero .top .t2{text-shadow:0 1px 10px rgba(5,8,30,1),0 0 3px rgba(5,8,30,.9);margin-top:8px;font-size:11px;color:var(--am)}
+.hero .tx{position:absolute;left:0;right:0;top:560px;text-shadow:0 2px 14px rgba(5,10,35,.55);z-index:2;text-align:center;color:#fff;padding:0 50px}
 .hero h1{font-weight:900;font-size:50px;line-height:.98;letter-spacing:-.01em}
 .hero p{margin-top:18px;font-size:19px;font-weight:500;line-height:1.35}
 .hero p b{color:var(--am);font-weight:900}
 
 /* corpo azul com moldura de linhas */
-.troque{background:var(--azul);color:#fff;padding:0 0 52px;position:relative}
-.frame{position:relative;margin:0 40px;padding:44px 42px 40px;border:1px solid rgba(255,255,255,.55)}
+.troque{position:relative;z-index:4;margin-top:-250px;color:#fff;padding:0 0 52px;background:linear-gradient(180deg,rgba(42,58,118,0) 0,rgba(42,58,118,0) 90px,rgba(42,58,118,.55) 180px,var(--azul) 250px)}
+.frame{position:relative;margin:0 40px;padding:44px 42px 40px;border:1px solid rgba(255,255,255,.6);background:rgba(34,48,104,.72);backdrop-filter:blur(8px)}
 .frame:before{content:"";position:absolute;inset:8px;border:1px solid rgba(255,255,255,.22);pointer-events:none}
-.frame:after{content:"";position:absolute;left:-40px;right:-40px;top:50%;height:1px;background:rgba(255,255,255,.22);z-index:0}
-.frame .in{position:relative;z-index:1;background:var(--azul);padding:4px 0}
+.frame .ln{position:absolute;top:50%;width:40px;height:1px;background:rgba(255,255,255,.3)}
+.frame .ln.l{left:-41px}.frame .ln.r{right:-41px}
+.frame .in{position:relative;z-index:1;padding:4px 0}
 .lead{text-wrap:balance;text-align:center;font-size:21px;font-weight:700;line-height:1.3}
 .lead em{font-style:normal;color:var(--am)}
 .sep{width:26px;margin:24px auto;display:block;opacity:.95}
@@ -70,14 +71,12 @@ body{font-family:RHD,sans-serif;color:var(--carvao)}
 .loft p b{color:var(--azul)}
 
 /* final */
-.fim{position:relative;overflow:hidden;background:var(--azul);color:#fff;text-align:center;padding:64px 56px 46px}
-.fim>.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.2;z-index:0}
-.fim>*:not(.bg){position:relative;z-index:1}
-.fim img.s{width:34px;display:block;margin:0 auto 22px}
-.fim h3{font-weight:700;font-size:25px;line-height:1.3}
-.fim .sig{display:block;font-family:Retro;font-weight:400;color:var(--am);font-size:70px;line-height:.7;margin-top:-2px}
-.fim .rule{color:#fff;margin:34px 0 0}
-.fim .rule img{width:150px}
+.fim{position:relative;width:640px;height:743px;overflow:hidden;text-align:center;color:var(--azul)}
+.fim>.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.fim .tx{position:absolute;left:0;right:0;top:56px;padding:0 56px;z-index:1}
+.fim .tx img.l{width:150px;display:block;margin:0 auto 26px}
+.fim h3{font-weight:700;font-size:25px;line-height:1.3;text-wrap:balance}
+.fim .sig{display:block;font-family:Retro;font-weight:400;color:var(--azul);font-size:80px;line-height:.7;margin-top:-2px}
 .foot{background:#1F2C5C;color:rgba(255,255,255,.7);text-align:center;font-size:11px;line-height:1.55;padding:20px 60px 24px}
 </style></head>
 <body>
@@ -97,7 +96,7 @@ body{font-family:RHD,sans-serif;color:var(--carvao)}
   </div>
 
   <div class="troque">
-    <div class="frame"><div class="in">
+    <div class="frame"><i class="ln l"></i><i class="ln r"></i><div class="in">
       <div class="lead">Troque os preparativos das ceias<br>por <em>mais tempo com a família.</em></div>
       <img class="sep" src="assets/svg/VS_Simbolo_Amarelo.svg" alt="">
       <div class="item">E as receitas de sempre, por <b>dezenas de sabores internacionais</b>, com música ao vivo.</div>
@@ -136,11 +135,12 @@ body{font-family:RHD,sans-serif;color:var(--carvao)}
   </div>
 
   <div class="fim">
-    <img class="bg" src="img_fim_aerea.jpg" alt="">
-    <img class="s" src="assets/svg/VS_Simbolo_Amarelo.svg" alt="">
-    <h3>Ainda dá tempo de mudar os planos e transformar este fim de ano numa coleção de</h3>
-    <span class="sig">grandes lembranças.</span>
-    <div class="rule"><img src="assets/svg/LOGO_VALE-SUICO_LETRAS-BRANCAS.svg" alt="Vale Suíço Resort"></div>
+    <img class="bg" src="img_fim_aerea.jpg" alt="Vista aérea do Vale Suíço Resort com as montanhas">
+    <div class="tx">
+      <img class="l" src="assets/svg/LOGO_VALE-SUICO_LETRAS-AZUIS.svg" alt="Vale Suíço Resort">
+      <h3>Ainda dá tempo de mudar os planos e transformar este fim de ano numa coleção de</h3>
+      <span class="sig">grandes lembranças.</span>
+    </div>
   </div>
   <div class="foot">Consulte disponibilidade, programação de lazer e permanência mínima do período escolhido.</div>
 
